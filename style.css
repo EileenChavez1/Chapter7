@@ -1,0 +1,206 @@
+/*
+Student Name: Eileen Hernandez Chavez 
+File Name: style.css
+Date: 10/21/2025 
+*/
+
+/* General Reset and Layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Grid Layout for All Pages */
+body {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1b0b3b, #3a0c5a); /* dark purple gradient */
+  color: #f9f5e1; /* off-white text */
+}
+
+/* Header */
+header {
+  grid-area: header;
+  background: #3a0c5a;
+  color: #ff7518; /* pumpkin orange */
+  text-align: center;
+  padding: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  border-bottom: 4px solid #9b111e; /* blood red accent */
+}
+
+header h1 {
+  font-family: "Chiller", "Impact", "Arial Black", sans-serif;
+  font-size: 5rem;
+  color: #ff7518; /* pumpkin orange */
+  text-align: center;
+  
+  /* Glow effect */
+  text-shadow:
+    0 0 5px #ff7518,
+    0 0 10px #ff7518,
+    0 0 15px #9b111e,
+    0 0 20px #3a0c5a;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #f9f5e1;
+}
+
+/* Navigation */
+nav {
+  grid-area: nav;
+  background: #3a0c5a; 
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  color: #ff7518;
+  text-decoration: none;
+  padding: 1rem 1.5rem;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  text-shadow: 0 0 10px #ff7518, 0 0 20px #ff7518;
+  transform: scale(1.05);
+}
+
+/* Main Content */
+main {
+  grid-area: main;
+  padding: 1.5rem;
+  background: rgba(27, 11, 59, 0.85); /* semi-transparent dark purple */
+  margin: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ff7518; /* orange glow */
+  min-height: 60vh;
+  transition: all 0.3s ease;
+}
+
+main:hover {
+  box-shadow: 0 0 25px #ff7518;
+}
+
+/* Section, Article, Aside */
+/* Section */
+section {
+  background-color: rgba(155, 17, 30, 0.3); /* translucent red */
+  border: 2px solid #9b111e;               /* strong red border */
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 12px #9b111e;            /* subtle red glow */
+  color: #f9f5e1;                           /* off-white text */
+}
+
+/* Article */
+article {
+  background-color: rgba(255, 117, 24, 0.3); /* translucent orange */
+  border: 2px solid #ff7518;                 /* bright orange border */
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 12px #ff7518;             /* orange glow */
+  color: #f9f5e1;
+}
+
+/* Aside */
+aside {
+  background-color: rgba(58, 12, 90, 0.35);  /* slightly brighter purple */
+  border: 2px solid #3a0c5a;               /* purple border */
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 12px #3a0c5a;            /* purple glow */
+  color: #f9f5e1;
+}
+
+/* Figure and Image */
+figure {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #ff7518;
+  display: block;
+  margin: 0 auto;
+}
+
+figcaption {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #ff7518;
+  word-wrap: break-word;
+}
+
+/* Footer */
+footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 1rem;
+  background: #1b0b3b;
+  color: #ff7518;
+  font-size: 0.9rem;
+  border-top: 2px solid #9b111e;
+}
+
+/* Responsive Design */
+@media (min-width: 600px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  body {
+    grid-template-areas:
+      "header header"
+      "nav nav"
+      "main main"
+      "footer footer";
+  }
+}
+
+/* Print View */
+@media print {
+  nav, footer {
+    display: none;
+  }
+  main {
+    box-shadow: none;
+    background: white;
+    color: black;
+  }
+}
+
+
